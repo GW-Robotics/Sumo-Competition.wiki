@@ -4,7 +4,7 @@ Welcome to the Sumo-2018 wiki!
 ![](https://github.com/GW-Robotics/Generic-Robot-Platform/raw/master/CAD/img/exploded-basic.PNG)
 
 # Sumo 2018
-### Instructions
+### Programming Instructions
 Move the sumo folder wherever you like, but do not rename the folder or the file inside.
 You can freely edit the contents of sumo.ino however you like.
 
