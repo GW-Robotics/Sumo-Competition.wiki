@@ -1,5 +1,12 @@
-**Welcome to Sumo 2019!** Here are the instructions you'll need to get started. 
+# Welcome to Sumo 2019!
+Here are the instructions you'll need to get started. 
 
 We've organized this so that multiple people can be working on things at the same time. One team member can **[wire](https://github.com/GW-Robotics/Sumo-Competition/wiki/Wiring)** the robot, one team member can **[build](https://github.com/GW-Robotics/Sumo-Competition/wiki/Building)** the frame, and the third team member can **[upload the code](https://github.com/GW-Robotics/Sumo-Competition/wiki/Code-Upload)**. At the end, all three of these components will come together into a working robot!
 
 As always, call a GW Robotics team member over if you have any questions.
+
+## Suggested Order of Operations
+1. [Wire](https://github.com/GW-Robotics/Sumo-Competition/wiki/Wiring) your electronic components
+2. [Build your robot frame](https://github.com/GW-Robotics/Sumo-Competition/wiki/Building)
+3. [Get the code uploaded](https://github.com/GW-Robotics/Sumo-Competition/wiki/Code-Upload)
+4. Try connecting to your bot and driving it around! **Note:** this "debugging" step will probably give you the most challenges
