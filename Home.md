@@ -1,9 +1,12 @@
-Welcome to the Sumo-2018 wiki!
+**Welcome to Sumo 2019!** Here are the instructions you'll need to get started. 
+
+We've organized this so that multiple people can be working on things at the same time. One team member can **wire** the robot, one team member can **build** the frame, and the third team member can **download the code**. At the end, all three of these components will come together into a working robot!
+
 ![](https://github.com/GW-Robotics/Generic-Robot-Platform/raw/master/Electrical/Robot%20Wiring.png)
 
 ![](https://github.com/GW-Robotics/Generic-Robot-Platform/raw/master/CAD/img/exploded-basic.PNG)
 
-# Sumo 2018
+# Sumo 2019
 ### Programming Instructions
 Move the sumo folder wherever you like, but do not rename the folder or the file inside.
 You can freely edit the contents of sumo.ino however you like.
