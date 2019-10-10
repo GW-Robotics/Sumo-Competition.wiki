@@ -2,7 +2,7 @@
 
 We've organized this so that multiple people can be working on things at the same time. One team member can **wire** the robot, one team member can **build** the frame, and the third team member can **download the code**. At the end, all three of these components will come together into a working robot!
 
-![](https://github.com/GW-Robotics/Generic-Robot-Platform/raw/master/Electrical/Robot%20Wiring.png)
+As always, call a GW Robotics team member over if you have any questions.
 
 ![](https://github.com/GW-Robotics/Generic-Robot-Platform/raw/master/CAD/img/exploded-basic.PNG)
 
